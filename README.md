@@ -127,6 +127,9 @@ same as normal ubuntu
 ### Debian Trixie on WSL aka Windows 10 Subsystem for Linux (tested)
 `sudo apt install make wget git gcc g++ lhasa libgmp-dev libmpfr-dev libmpc-dev flex bison gettext texinfo ncurses-dev autoconf rsync libreadline-dev`
 
+### Debian Trixie on Raspberry Pi Zero 32-Bit (tested)
+`sudo apt install make wget git gcc g++ lhasa libgmp-dev libmpfr-dev libmpc-dev flex bison gettext texinfo ncurses-dev autoconf rsync libreadline-dev`
+
 ## Howto Clone and Download All You Need
 ```
 git clone https://github.com/PTz0uAH/amiga-gcc
