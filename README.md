@@ -54,6 +54,16 @@ There are also libraries (SDKs) which can be downloaded and installed. These lib
 
 Various AmigaOS-specific patches have been applied to this version of gcc. None if these changes modify the original copyright in any way. All other changes are published under the terms of the GNU GENERAL PUBLIC LICENSE V2.
 
+## Prerequisites (tested OK)
+
+### Debian Trixie on WSL aka Windows 10 Subsystem for Linux
+`sudo apt install make wget git gcc g++ lhasa libgmp-dev libmpfr-dev libmpc-dev flex bison gettext texinfo ncurses-dev autoconf rsync libreadline-dev`
+
+### Debian Trixie on Raspberry Pi Zero 32-Bit
+`sudo apt install make wget git gcc g++ lhasa libgmp-dev libmpfr-dev libmpc-dev flex bison gettext texinfo ncurses-dev autoconf rsync libreadline-dev`
+
+<!--
+
 ## Prerequisites (please report at issues if you tested an untested section)
 
 ### Centos (not tested)
@@ -122,13 +132,7 @@ pacman -S git base-devel gcc flex gmp-devel mpc-devel mpfr-devel ncurses-devel r
 Also note that you **MUST** cd into an **absolute path** e.g. `cd /c/msys64/home/test/amiga-gcc/` before running make, or builds may fail, because some files aren't found correctly (that's a msys2 bug).
 
 ### Ubuntu running on the Windows 10 Linux subsystem (not tested)
-same as normal ubuntu
-
-### Debian Trixie on WSL aka Windows 10 Subsystem for Linux (tested)
-`sudo apt install make wget git gcc g++ lhasa libgmp-dev libmpfr-dev libmpc-dev flex bison gettext texinfo ncurses-dev autoconf rsync libreadline-dev`
-
-### Debian Trixie on Raspberry Pi Zero 32-Bit (tested)
-`sudo apt install make wget git gcc g++ lhasa libgmp-dev libmpfr-dev libmpc-dev flex bison gettext texinfo ncurses-dev autoconf rsync libreadline-dev`
+same as normal ubuntu -->
 
 ## Howto Clone and Download All You Need
 ```
